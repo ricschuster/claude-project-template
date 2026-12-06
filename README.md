@@ -81,7 +81,12 @@ key in the `actions/cache` step of your CI job.
 - `docs/design/`: design notes, starting with a project brief template.
 - `docs/decisions/`: Architecture Decision Records (ADRs).
 - `docs/handoffs/`: session handoff template for continuity between work
-  sessions.
+  sessions, and the priority list (`PRIORITIES.md`, kept under about 8 KB, with
+  an archive and a parked list that are not read at session start).
+- `docs/agent-workflow.md`: how Claude coordinates sub-agents (package size,
+  model and effort, tiered checks, brief checklist, watchdog).
+- `docs/commands.md`: the full command list, kept out of `CLAUDE.md` so
+  session start stays small.
 - `.github/`: issue forms, PR template, Dependabot config, a stack-neutral CI
   workflow (docs-only PRs skip stack jobs, one required `checks` status), and
   optional solo-maintainer auto-merge and cache-warming workflows.
