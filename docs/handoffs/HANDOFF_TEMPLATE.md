@@ -1,6 +1,6 @@
 # Session Handoff: YYYY-MM-DD
 
-<!-- Open the handoff PR in the same session. The next session starts by reading the latest file in this folder. -->
+<!-- Open the handoff PR in the same session. The next session starts by reading the latest file in this folder. Put the handoff in the last pull request of the session, not in one of its own. -->
 
 ## Summary
 
@@ -18,6 +18,11 @@ One short paragraph: what this session was about and where things stand.
 ## Next actions
 
 1. The most useful thing to pick up next, and why.
+
+## Checks
+
+- What ran before the pull request (tests, build, end to end runs) and the results,
+  or what was left running in the background.
 
 ## Risks or decisions needed
 
